@@ -1,0 +1,9 @@
+*.key
+id_*
+*.pcap
+*.pcapng
+credentials*
+*.bak
+*.swp
+__pycache__/
+.pytest_cache/
